@@ -15,13 +15,13 @@ const vastShadow = Vast_Shadow({
 });
 
 export const metadata: Metadata = {
-  title: "Jayesh Patil — Product Designer Portfolio",
+  title: "Rifqi Sigwan Nugraha — Data Scientist",
   description:
-    "UI/UX Designer & Full Stack Developer crafting visually stunning, user-centric interfaces.",
+    "Data Scientist & Backend Engineer — AI, ML pipelines, IoT systems. Telkom University IT, Bank Indonesia Scholar.",
   openGraph: {
-    title: "Jayesh Patil — Product Designer Portfolio",
+    title: "Rifqi Sigwan Nugraha — Data Scientist",
     description:
-      "UI/UX Designer & Full Stack Developer crafting visually stunning, user-centric interfaces.",
+      "Data Scientist & Backend Engineer — AI, ML pipelines, IoT systems. Telkom University IT, Bank Indonesia Scholar.",
     type: "website",
   },
 };
@@ -36,7 +36,7 @@ export default function RootLayout({
       lang="en"
       className={`${urbanist.variable} ${vastShadow.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-[family-name:var(--font-urbanist)]">
+      <body className="min-h-full flex flex-col font-[family-name:var(--font-urbanist)] bg-bg text-text">
         {children}
       </body>
     </html>
