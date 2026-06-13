@@ -87,18 +87,14 @@ function Hero() {
           HEY,
         </p>
 
-        {/* I&apos;m */}
-        <p className="text-text-secondary text-[1.5rem] md:text-[2rem] font-light tracking-tight -mt-3">
-          I&apos;m
-        </p>
-
-        {/* Name */}
-        <h1
-          className="font-[family-name:var(--font-vast-shadow)] text-hero text-text leading-none max-w-full bg-gradient-to-b from-accent-light via-accent to-accent-glow bg-clip-text text-transparent"
-        >
-          Rifqi
-          <br />
-          <span className="text-text">Sigwan</span>
+        {/* I&apos;m Name */}
+        <h1 className="text-text-secondary text-[1.5rem] md:text-[2rem] font-light tracking-tight -mt-2">
+          I&apos;m{" "}
+          <span
+            className="font-[family-name:var(--font-vast-shadow)] bg-gradient-to-b from-accent-light via-accent to-accent-glow bg-clip-text text-transparent text-hero block md:inline"
+          >
+            Rifqi Sigwan Nugraha
+          </span>
         </h1>
 
         {/* Subtitle */}
@@ -117,7 +113,7 @@ function Hero() {
             Let&apos;s Connect
           </a>
           <a
-            href="https://linkedin.com/in/rifqi-sigwan-nugraha"
+            href="https://www.linkedin.com/in/rifqi-sigwan-nugraha-b927971a0"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex border border-border-light text-text-secondary px-7 py-3 rounded-full text-base font-semibold hover:border-accent hover:text-accent transition-all duration-200"
@@ -614,15 +610,20 @@ function Footer() {
             >
               rifqisigwannugraha@gmail.com
             </a>
-            <span className="text-text-muted">
+            <a
+              href="https://wa.me/6282246326670"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-text-muted hover:text-accent transition-colors"
+            >
               +62 822 4632 6670
-            </span>
+            </a>
           </div>
 
           {/* Social */}
           <div className="flex gap-5">
             {[
-              ["LinkedIn", "https://linkedin.com/in/rifqi-sigwan-nugraha"],
+              ["LinkedIn", "https://www.linkedin.com/in/rifqi-sigwan-nugraha-b927971a0"],
               ["GitHub", "https://github.com/karuqii9704"],
               ["Instagram", "https://instagram.com/rfqsn_"],
             ].map(([name, url]) => (
